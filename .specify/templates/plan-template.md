@@ -31,7 +31,16 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] Code Quality Gate: Identify linting, formatting, static analysis, and code review
+      requirements for this feature.
+- [ ] Testing Gate: Define required automated tests (unit/integration/e2e as applicable),
+      including regression tests for bug fixes.
+- [ ] UX Consistency Gate: Document applicable design system patterns, accessibility
+      requirements, and any approved deviations.
+- [ ] Performance Gate: Define measurable budgets for impacted workflows and how they
+      will be validated (benchmark/load/profiling).
+- [ ] Exception Log: Record any temporary constitution exceptions with owner, due date,
+      and mitigation plan.
 
 ## Project Structure
 
